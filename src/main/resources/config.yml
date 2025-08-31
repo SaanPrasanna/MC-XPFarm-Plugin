@@ -1,0 +1,70 @@
+# NOTE: Only OPs can create/manage farms, but ALL players can kill mobs and get XP.
+
+# The item used as a wand to create and manage farms
+wand-item: STICK
+
+# The particle effect shown when selecting positions
+selection-particle: VILLAGER_HAPPY
+
+# Maximum number of farms a player can create
+max-farms-per-player: 3
+
+# Delay between mob spawns (in ticks, 20 ticks = 1 second)
+mob-spawn-delay: 20
+
+# Available mob types for farms
+available-mobs:
+  - ZOMBIE
+  - SKELETON
+  - WITHER_SKELETON
+  - ENDERMAN
+
+# Default mob type when creating a new farm
+default-mob: ZOMBIE
+
+# Health of spawned mobs (lower = easier to kill)
+mob-health: 1.0
+
+# Whether to show particle effects
+show-particles: true
+
+# Whether mobs should face towards the nearest player when spawned
+mobs-face-players: true
+
+# Whether mobs drop items when killed (false = XP only, true = normal drops)
+mob-drops-items: false
+
+# Chunk optimization settings
+# Number of chunks around farm to check for players before spawning/maintaining mobs
+chunk-check-radius: 1
+
+# Enable debug mode for troubleshooting (shows additional console messages)
+debug-mode: false
+
+# XP System Configuration
+xp-settings:
+  # Enable custom XP rewards (if false, uses vanilla XP)
+  enable-custom-xp: true
+  
+  # Global multiplier applied to all XP rewards
+  global-xp-multiplier: 1.0
+  
+  # Individual XP rewards per mob type
+  mob-xp-rewards:
+    ZOMBIE: 5
+    SKELETON: 5
+    WITHER_SKELETON: 7
+    ENDERMAN: 8
+  
+  # Bonus XP system settings
+  bonus-xp-chance: 0.1
+  bonus-xp-multiplier: 2.0
+
+messages:
+  wand-given: "&aYou have been given the XP Farm wand!"
+  position-selected: "&aPosition selected! Right-click to confirm the farm location."
+  farm-created: "&aXP Farm created successfully! Mob type: &e{mob}"
+  farm-removed: "&cXP Farm removed!"
+  max-farms-reached: "&cYou have reached the maximum number of farms ({max})!"
+  no-permission: "&cYou don't have permission to use this command!"
+  invalid-mob: "&cInvalid mob type! Available: {mobs}"

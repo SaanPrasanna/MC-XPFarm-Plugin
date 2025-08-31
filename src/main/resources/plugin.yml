@@ -1,0 +1,20 @@
+name: XP-Farm
+version: '1.0'
+main: xyz.rgenesis.xPFarm.XPFarm
+api-version: '1.20'
+author: Sandun Prasanna
+description: XP farm plugin - OPs create/manage farms, all players can kill mobs for XP.
+
+commands:
+  xpfarm:
+    description: Main XP Farm command
+    usage: /xpfarm <wand|list|setmob|info|reload>
+    aliases: [xpf, farm]
+
+permissions:
+  xpfarm.use:
+    description: Allows using XP farm features
+    default: op
+  xpfarm.admin:
+    description: Allows administrative features like reload
+    default: op
