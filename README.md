@@ -1,6 +1,6 @@
 # XP Farm Plugin
 
-A comprehensive Minecraft plugin that allows players to create XP farms using a wand system. Players can select locations and spawn immobilized mobs that respawn immediately after being killed, providing a convenient way to farm experience points.
+A comprehensive Minecraft plugin that allows OP's to create XP farms using a wand system. Players can select locations and spawn immobilized mobs that respawn immediately after being killed, providing a convenient way to farm experience points.
 
 ## Features
 
@@ -9,21 +9,20 @@ A comprehensive Minecraft plugin that allows players to create XP farms using a 
 - **Immobilized Mobs**: Spawned mobs cannot move or damage players
 - **Instant Respawn**: Mobs respawn immediately after being killed
 - **Custom XP System**: Configurable XP rewards with multipliers and bonus chances
-- **Player Ownership**: Each farm is owned by the player who created it
 - **Configurable Limits**: Set maximum farms per player
 - **Particle Effects**: Visual feedback for farm creation, mob spawning, and bonus XP
 - **Admin Commands**: Reload configuration and manage farms and XP settings
 
 ## Commands
 
-### Player Commands
+### Basic Commands
 - `/xpfarm wand` - Get the XP Farm wand
 - `/xpfarm list` - List your farms
 - `/xpfarm setmob <type>` - Change mob type of nearby farm
 - `/xpfarm xp info` - Show current XP settings and rewards
 - `/xpfarm info` - Show plugin information
 
-### Admin Commands
+### Advanced Commands
 - `/xpfarm xp set <mob> <amount>` - Set XP reward for specific mob type
 - `/xpfarm xp multiplier <value>` - Set global XP multiplier (0.1-50.0)
 - `/xpfarm xp bonus <chance> <multiplier>` - Configure bonus XP system
